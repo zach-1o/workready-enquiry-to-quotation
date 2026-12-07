@@ -1,0 +1,17 @@
+{
+  "STEEL-VALVE-25MM": {
+    "name": "Steel valve 25mm",
+    "unit_price_inr": 850,
+    "stock": 120
+  },
+  "BRASS-FITTING-15MM": {
+    "name": "Brass fitting 15mm",
+    "unit_price_inr": 210,
+    "stock": 0
+  },
+  "PVC-PIPE-2IN": {
+    "name": "PVC pipe 2 inch (per metre)",
+    "unit_price_inr": 95,
+    "stock": 500
+  }
+}
