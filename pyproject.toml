@@ -1,0 +1,9 @@
+[project]
+name = "workready-enquiry-to-quotation"
+version = "0.1.0"
+description = "Enquiry-to-quotation draft builder: deterministic pricing, out-of-stock lines back-ordered, never billed."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
